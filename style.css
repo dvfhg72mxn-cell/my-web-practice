@@ -8,3 +8,16 @@ body {
 h1 {
   color: #2563eb;
 }
+
+nav {
+  background-color: #2563eb;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 1.5rem;
+}
